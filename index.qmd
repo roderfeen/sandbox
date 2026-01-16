@@ -1,0 +1,34 @@
+# Title
+
+## Existing header
+
+Existing text
+
+{{< external example-external.md#header-1 >}}
+{{< external example-external.md#header-2 >}}
+
+## Another existing header
+
+Existing text
+
+
+{{< external example-external.md#header-1 >}}
+
+{{< external example-external.md#header-2 >}}
+
+
+![[example-external#header-1]]
+
+![[example-external#header-2]]
+
+
+![[LFFU#demorree-introduction]]
+
+
+
+
+[example-external#header-1]: example-external.md "Title"
+[example-external#header-2]: example-external.md "Title"
+
+
+[LFFU#demorree-introduction]: ../foam/phd/300-permanent-notes/LFFU.md "LFFU"

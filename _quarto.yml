@@ -1,0 +1,35 @@
+project:
+  type: book
+  # pre-render: 
+    # - scripts/foam_embed-pre-render.py
+    # - scripts/foam_embed.py
+
+book:
+  title: "book-test"
+  author: "Norah Jones"
+  date: "1/11/2026"
+  chapters:
+    - text: "Front matter"
+      file: index.qmd
+# bibliography: references.bib
+
+# Custom commands
+# degreetype: Doctor of Philosophy
+# submitted: 2024
+# affiliation: Department of Econometrics & Business Statistics
+# degrees: 'B.Sc. (Hons), University of Tangambalanga'
+
+# format:
+  # thesis-html: default
+  # html: 
+    # Enable wikilinks so Pandoc parses ![[...]] as an Image element
+    # from: markdown+wikilinks
+  # thesis-pdf: default
+
+filters:
+  # - filters/foam-embed.lua # embeds it as a link with the actual content behind the link?
+  - filters/foam-embed-to-external.lua # Seems to work as long as files are in same project. This would require a quarto render to latex of a draft .qmd file and then the latex is the final worked on thing. That seems oke workflow wise. You would copy the files needed for a project from draft into 
+  
+# - filters/resolve-foam-sections.lua
+
+
